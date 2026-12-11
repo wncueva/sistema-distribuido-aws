@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 5s
+scrape_configs:
+  - job_name: auth-service
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["auth-service:8081"]
+  - job_name: transactions-api
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["transactions-api:8082"]

@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: observabilidad
+    folder: Observabilidad
+    type: file
+    options:
+      path: /etc/grafana/dashboards
